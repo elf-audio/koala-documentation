@@ -10,7 +10,7 @@ Export menu entries:
 * SHARE KOALA SONG: export .koala file and share with your other devices and friends. File can be opened in any other version of Koala.
 * CURR SEQUENCE MIDI: export the current sequence as a standard MIDI file, for example to continue in a DAW or to drive hardware from another sequencer.
 * ABLETON DRUM RACK: export an ableton drum rack .adg file with all pads in your project. File can be opened in any recent version of Ableton.
-* ABLETON LIVE SET (iOS, macOS, Windows): export either mixed down loops for Ableton Live Lite or individual stems of sequences for paid versions of Ableton Live. This option is ideal if you want to continue working on your song in arrangement mode of Ableton.
+* ABLETON LIVE SET (iOS, macOS): export either mixed down loops for Ableton Live Lite or individual stems of sequences for paid versions of Ableton Live. This option is ideal if you want to continue working on your song in arrangement mode of Ableton.
 * GET ABLETON LIVE LITE (iOS): opens a prompt to enter your email address to get a free version of Ableton Live Lite.
 
 The EXPORT window that follows has these settings:
